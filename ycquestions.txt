@@ -1,0 +1,25 @@
+BASIC DETAILS:
+  - name
+  - Are you a technical founder?
+  - education
+  - Please tell us in one or two sentences about the most impressive thing other than this startup that you have built or achieved.
+  - Tell us about things you’ve built before. Include URLs if possible.
+  - List any competitions/awards you have won, or papers you’ve published.
+  - List any relevant or impressive test scores.
+
+
+  Company:
+  - Company name
+  - Describe what your company does in 50 characters or less.
+  - Company URL, if any
+  - Please provide a link to the product, if any.
+  - What is your company going to make?
+  Progress:
+  - How far along are you?
+  - Are people using your product?
+  - Do you have revenue?
+  Idea:
+  - Who are your competitors? What do you understand about your business that they don’t?
+  - How do or will you make money? How much could you make?
+  Equity/curious:
+  - What convinced you to apply to Y Combinator?
